@@ -1,0 +1,26 @@
+{
+  "@VER": "1.2",
+  "USER": {
+    "@USERNAME": "testsms",
+    "@PASSWORD": "NotifyHub@11"
+  },
+  "SMS": [
+    {
+      "@UDH": "0",
+      "@CODING": "1",
+      "@TEXT": "mobile number is not registered for this facility. Please visit to your home branch to avail this facility. TJSB Bank",
+      "@ID": "1",
+      "SEND_ON": "2022-12-30 13:19:42",
+      "ADDRESS": [
+        {
+          "@FROM": "TJSBSB",
+          "@TO": "7410540546",
+          "@SEQ": "1",
+          "@TAG": "123~00987653345",
+          "@CUSTOM1": "ABC",
+          "@CUSTOM2": "XYZ"
+        }
+      ]
+    }
+  ]
+}
